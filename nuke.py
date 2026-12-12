@@ -4,7 +4,7 @@ from discord.ext import commands
 import random
 import time
 
-BOT_TOKEN = "MTUwMjU5NzU5MzAxOTA1NjEyOA.GP_P1l.vxG_ICGfOeInZagJwXZuUKXhAoSx2JoFOd9ExM"
+BOT_TOKEN = "MTUzODIyNjgwOTUxMzA1NDM1MA.GuZcfv.ASI6c9kn9zs4uCxAZQknaCyNdzvqCTSkKiGNrc"
 PREFIX = "$"
 
 CHANNEL_NAME = "Xo.Rev On Top"
